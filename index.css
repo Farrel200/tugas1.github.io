@@ -54,15 +54,18 @@ h1{
     text-align: center;
     cursor: pointer;
     transition: transform 0.3s;
+    flex-wrap: wrap;
 }
 .character img {
     width: 150px;
     height: 150px;
     border-radius: 50%;
     border: 2px solid darkblue;
+    flex-wrap: wrap;
  }
 .character:hover {
     transform: scale(1.1);
+    flex-wrap: wrap;
 }
 
 /* Modal */
